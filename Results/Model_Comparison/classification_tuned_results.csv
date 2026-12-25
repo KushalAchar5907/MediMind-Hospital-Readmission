@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1_Score,ROC_AUC,Best_Parameters
+Logistic_Regression,0.6551537781271495,0.17665486243530373,0.5711140466754734,0.26984292104441904,0.6578193078235338,"{'model__solver': 'liblinear', 'model__C': 0.01}"
+Decision_Tree,0.6316694507222168,0.17312984738553916,0.6094231616028182,0.2696541646371164,0.659025364060184,"{'model__min_samples_split': 2, 'model__min_samples_leaf': 1, 'model__max_depth': 5, 'model__criterion': 'gini'}"
+Random_Forest,0.6768202810258426,0.18167036215816704,0.5411712901805372,0.2720230190349712,0.6674656635520351,"{'model__n_estimators': 300, 'model__min_samples_split': 5, 'model__min_samples_leaf': 5, 'model__max_depth': 20}"

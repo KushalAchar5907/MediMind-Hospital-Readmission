@@ -1,0 +1,4 @@
+Model,MAE,MSE,RMSE,R2_Score,Best_Parameters
+Linear_Regression,2.2841957379163493,8.505833238430295,2.9164761679859987,0.022775814635647484,{'model__fit_intercept': True}
+Decision_Tree,2.272469282353436,8.471006703503377,2.910499390740939,0.026776990213514873,"{'model__min_samples_split': 2, 'model__min_samples_leaf': 5, 'model__max_depth': 10}"
+Random_Forest,2.260832637835135,8.35991596385495,2.891351926669417,0.03954006168592139,"{'model__n_estimators': 200, 'model__min_samples_split': 2, 'model__min_samples_leaf': 2, 'model__max_depth': 10}"

@@ -1,0 +1,3 @@
+Test,Variables,Statistic,P_Value,Decision,Conclusion
+Chi-Square,Medication Changes vs Readmission,38.596054952359694,5.212417406066974e-10,Reject Null Hypothesis,Medication changes are associated with readmission.
+Welch's T-Test,Previous Inpatient Visits vs Readmission,-40.03916778697849,0.0,Reject Null Hypothesis,Average previous inpatient visits differ between the groups.
